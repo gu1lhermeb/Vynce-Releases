@@ -1,10 +1,11 @@
 {
-  "version": "1.0.15",
+  "version": "1.0.16",
   "published_at": "2026-12-19",
   "notes": [
-    "Aviso claro quando a IA conectada ao Hermes atinge o limite de uso, inclusive durante o autorreparo."
+    "Validações de imagem, clipe e sincronismo mais tolerantes: o vídeo sai e os pontos de atenção viram aviso de revisão.",
+    "Animação no card mostra quando o Vynce está trabalhando em um vídeo."
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.15.zip",
-  "sha256": "af2e32c0ae79782a39a050eb96a029d59dfe805e5525ee12a1852f5b85dace64",
-  "tamanho": 40902598
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.16.zip",
+  "sha256": "542605b428efafe3e02d3da7a70fcd56ad3fa3d5d4beb8dd750d4632d234fe18",
+  "tamanho": 40907685
 }
