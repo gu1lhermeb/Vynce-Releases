@@ -1,11 +1,12 @@
 {
-  "version": "1.0.16",
+  "version": "1.0.18",
   "published_at": "2026-12-19",
   "notes": [
-    "Validações de imagem, clipe e sincronismo mais tolerantes: o vídeo sai e os pontos de atenção viram aviso de revisão.",
-    "Animação no card mostra quando o Vynce está trabalhando em um vídeo."
+    "Saldo de créditos do Google Flow no topo do Vynce, com troca entre contas e botão para conectar outra conta.",
+    "Quando os créditos do Flow acabam, o vídeo pausa na hora em vez de ficar tentando gerar.",
+    "Vídeo pronto com avisos mostra só um resumo simples."
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.16.zip",
-  "sha256": "542605b428efafe3e02d3da7a70fcd56ad3fa3d5d4beb8dd750d4632d234fe18",
-  "tamanho": 40907685
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.18.zip",
+  "sha256": "10bc6893f80078198d64861028649feb5395ffbdce4c983b338bedbcd5eae72d",
+  "tamanho": 40913766
 }
