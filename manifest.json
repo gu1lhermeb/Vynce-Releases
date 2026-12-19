@@ -1,0 +1,14 @@
+{
+  "version": "1.0.14",
+  "published_at": "2026-12-19",
+  "notes": [
+    "Referência voltou a funcionar",
+    "Headline (até 8s): o avatar fala com a própria voz quando a referência tem fala",
+    "Quando a IA reprova algo, o vídeo sai com aviso",
+    "Falhas de áudio do Flow são reenviadas sozinhas",
+    "Atualizações pelo botão Atualizar no painel ou pedindo ao Hermes: atualiza o vynce"
+  ],
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.14.zip",
+  "sha256": "59f0bc6beac3a528c6b87a6b485e7c5d102b4926c3202909510ced8383d8d74e",
+  "tamanho": 40901960
+}
