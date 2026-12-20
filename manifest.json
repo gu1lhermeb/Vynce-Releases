@@ -1,10 +1,10 @@
 {
-  "version": "1.0.21",
+  "version": "1.0.22",
   "published_at": "2026-12-19",
   "notes": [
-    "Créditos do Flow no topo, troca de conta corrigida, pausa sem créditos, revisão da IA mais tolerante e animação de progresso."
+    "Nova aba Vitrine: avatares prontos separados por nicho, com link direto para o Instagram."
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.21.zip",
-  "sha256": "719dd7fef70324583266ceee10a7178592a1045c0c7b1540c4d5a2452a822b7e",
-  "tamanho": 40914651
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.22.zip",
+  "sha256": "572896ef9843dc85d70551c6346fc1968af107ee96129431de4546a65ab71597",
+  "tamanho": 40979192
 }
