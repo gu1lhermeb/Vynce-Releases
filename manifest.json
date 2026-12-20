@@ -1,12 +1,10 @@
 {
-  "version": "1.0.18",
+  "version": "1.0.21",
   "published_at": "2026-12-19",
   "notes": [
-    "Saldo de créditos do Google Flow no topo do Vynce, com troca entre contas e botão para conectar outra conta.",
-    "Quando os créditos do Flow acabam, o vídeo pausa na hora em vez de ficar tentando gerar.",
-    "Vídeo pronto com avisos mostra só um resumo simples."
+    "Créditos do Flow no topo, troca de conta corrigida, pausa sem créditos, revisão da IA mais tolerante e animação de progresso."
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.18.zip",
-  "sha256": "10bc6893f80078198d64861028649feb5395ffbdce4c983b338bedbcd5eae72d",
-  "tamanho": 40913766
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.21.zip",
+  "sha256": "719dd7fef70324583266ceee10a7178592a1045c0c7b1540c4d5a2452a822b7e",
+  "tamanho": 40914651
 }
