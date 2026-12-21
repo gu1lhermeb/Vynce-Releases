@@ -1,10 +1,10 @@
 {
-  "version": "1.0.27",
+  "version": "1.0.28",
   "published_at": "2026-12-21",
   "notes": [
-    "Conectar outra conta do Flow agora pega a conta e o saldo sozinho depois do login."
+    "Nenhum clipe com fala cortada; o Vynce aceita sozinho o aviso de direitos de imagem do Flow."
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.27.zip",
-  "sha256": "13d882fe3431efe0f8804ce99873e3e18b9d8419745821cac52177d805cdf2ca",
-  "tamanho": 40995780
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.28.zip",
+  "sha256": "3910ef52571048a0b71ed0a8a39ed2b8127de69591c10919b2d734e8cf92a84d",
+  "tamanho": 40996721
 }
