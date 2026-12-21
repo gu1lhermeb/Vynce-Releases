@@ -1,10 +1,10 @@
 {
-  "version": "1.0.30",
+  "version": "1.0.31",
   "published_at": "2026-12-21",
   "notes": [
-    "Caixas de política do Flow: o Vynce rola até o fim e clica em Continuar sozinho."
+    "Clipes nunca mais viram imagem parada com voz sintética; Flow recebe só o quadro inicial"
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.30.zip",
-  "sha256": "71ab280505dfcc0ec62bf5d92a5997d28c39b56ef14489cd6c53232f6a32e474",
-  "tamanho": 40997280
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.31.zip",
+  "sha256": "0a6f7ce221e0f81da5f43e62a14f6859041dc070ce81a3ca0d5a360e3f7fdd11",
+  "tamanho": 40995950
 }
