@@ -1,10 +1,10 @@
 {
-  "version": "1.0.22",
-  "published_at": "2026-12-19",
+  "version": "1.0.23",
+  "published_at": "2026-12-21",
   "notes": [
-    "Nova aba Vitrine: avatares prontos separados por nicho, com link direto para o Instagram."
+    "Ver o que já foi produzido em cada etapa, nível de exigência da revisão, pausa por créditos antes de cada clipe, cenas sem rosto, legendas removidas, fala sem cortes e retomar vídeo parado."
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.22.zip",
-  "sha256": "572896ef9843dc85d70551c6346fc1968af107ee96129431de4546a65ab71597",
-  "tamanho": 40979192
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.23.zip",
+  "sha256": "b3ccf73059b76d92585b3e03ddf6eabdb9013481bb414b1aedb9366871fce3df",
+  "tamanho": 40993138
 }
