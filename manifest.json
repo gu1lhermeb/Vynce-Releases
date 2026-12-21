@@ -1,10 +1,10 @@
 {
-  "version": "1.0.26",
+  "version": "1.0.27",
   "published_at": "2026-12-21",
   "notes": [
-    "Palavra-chave do perfil sempre no roteiro e na descrição; parar produção mostra carregando até salvar; botão para apagar produção interrompida."
+    "Conectar outra conta do Flow agora pega a conta e o saldo sozinho depois do login."
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.26.zip",
-  "sha256": "6379243280945f0da0f5ddf84da5a28e131bd1ebb3125ce642947ef2c10e2164",
-  "tamanho": 40995549
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.27.zip",
+  "sha256": "13d882fe3431efe0f8804ce99873e3e18b9d8419745821cac52177d805cdf2ca",
+  "tamanho": 40995780
 }
