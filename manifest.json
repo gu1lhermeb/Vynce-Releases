@@ -1,10 +1,10 @@
 {
-  "version": "1.0.29",
+  "version": "1.0.30",
   "published_at": "2026-12-21",
   "notes": [
-    "O Vynce passa sozinho pelas caixas de boas-vindas do Flow em contas novas (Avançar/Começar)."
+    "Caixas de política do Flow: o Vynce rola até o fim e clica em Continuar sozinho."
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.29.zip",
-  "sha256": "b44a54dd22d5f1f1f4ef2824d794ebd2b70b14c8cd9d1d42a9b444f46eb9661f",
-  "tamanho": 40996980
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.30.zip",
+  "sha256": "71ab280505dfcc0ec62bf5d92a5997d28c39b56ef14489cd6c53232f6a32e474",
+  "tamanho": 40997280
 }
