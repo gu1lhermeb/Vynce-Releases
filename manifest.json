@@ -1,10 +1,10 @@
 {
-  "version": "1.0.24",
+  "version": "1.0.25",
   "published_at": "2026-12-21",
   "notes": [
-    "Confirmação na tela ao trocar de conta do Flow, contas que saíram do navegador somem da lista, animação ao conferir o saldo e retomar vídeo parado."
+    "Clipes divididos por frase completa (até 8s), sem cortar palavras ou frases no meio."
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.24.zip",
-  "sha256": "0312304144071379194da6eb1b9ce184080ef86e26c28f4efd82f6e29a6d0b41",
-  "tamanho": 40993226
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.25.zip",
+  "sha256": "4634f7aa830fcb2d21018918c59d4767ed2762b2e69d4940d6a2f92e9fe5bf28",
+  "tamanho": 40994325
 }
