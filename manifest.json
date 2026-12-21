@@ -1,10 +1,10 @@
 {
-  "version": "1.0.23",
+  "version": "1.0.24",
   "published_at": "2026-12-21",
   "notes": [
-    "Ver o que já foi produzido em cada etapa, nível de exigência da revisão, pausa por créditos antes de cada clipe, cenas sem rosto, legendas removidas, fala sem cortes e retomar vídeo parado."
+    "Confirmação na tela ao trocar de conta do Flow, contas que saíram do navegador somem da lista, animação ao conferir o saldo e retomar vídeo parado."
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.23.zip",
-  "sha256": "b3ccf73059b76d92585b3e03ddf6eabdb9013481bb414b1aedb9366871fce3df",
-  "tamanho": 40993138
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.24.zip",
+  "sha256": "0312304144071379194da6eb1b9ce184080ef86e26c28f4efd82f6e29a6d0b41",
+  "tamanho": 40993226
 }
