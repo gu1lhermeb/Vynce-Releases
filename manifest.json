@@ -1,12 +1,10 @@
 {
-  "version": "1.0.37",
+  "version": "1.0.38",
   "published_at": "2026-12-22",
   "notes": [
-    "Versão manual no modo Referência: aprove ou refaça cada imagem e cada clipe.",
-    "Clipes com a primeira palavra cortada são detectados e refeitos.",
-    "Vídeo em tela cheia aparece inteiro, sem cortar."
+    "Emenda entre clipes da mesma cena: o próximo começa do fim real do anterior, sem pulo."
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.37.zip",
-  "sha256": "dfbbe24705aeae4d03edb56876bedb1de7bf297ebf64a685d15ee9fbbe29070b",
-  "tamanho": 41065027
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.38.zip",
+  "sha256": "8314b014dbe0fc1ad9f4fe1b0e2a1bacac0091f97783b610211f34b839d32cdc",
+  "tamanho": 41065110
 }
