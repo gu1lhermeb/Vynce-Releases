@@ -1,10 +1,11 @@
 {
-  "version": "1.0.31",
-  "published_at": "2026-12-21",
+  "version": "1.0.32",
+  "published_at": "2026-12-22",
   "notes": [
-    "Clipes nunca mais viram imagem parada com voz sintética; Flow recebe só o quadro inicial"
+    "Palavra-chave falada com clareza e conferida no áudio",
+    "Botão para conferir o saldo de todas as contas do Flow"
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.31.zip",
-  "sha256": "0a6f7ce221e0f81da5f43e62a14f6859041dc070ce81a3ca0d5a360e3f7fdd11",
-  "tamanho": 40995950
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.32.zip",
+  "sha256": "221937eb1f143a8ead0a42b7f878957391041d414e62526a5752a728f3ac394d",
+  "tamanho": 40997150
 }
