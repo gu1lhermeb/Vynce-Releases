@@ -1,10 +1,11 @@
 {
-  "version": "1.0.35",
+  "version": "1.0.36",
   "published_at": "2026-12-22",
   "notes": [
-    "Vitrine: 10 novos perfis, nos nichos Finanças e negócios e Culinária."
+    "Clipes não ficam mais soltos em Downloads: a cópia do navegador vai para a pasta do vídeo e é apagada.",
+    "Quando o vídeo fica pronto, imagens e clipes são apagados; se algo falhar, o Vynce tenta de novo ao abrir."
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.35.zip",
-  "sha256": "393bca565af3e9be308a332754b0cd9ab61fdf7565025bc79dd29c2e4878319a",
-  "tamanho": 41058787
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.36.zip",
+  "sha256": "c1c40916f133917f80218e19755fc9c62ed7d633f745ab072f43f49cb1ca85f5",
+  "tamanho": 41059907
 }
