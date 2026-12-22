@@ -1,11 +1,12 @@
 {
-  "version": "1.0.36",
+  "version": "1.0.37",
   "published_at": "2026-12-22",
   "notes": [
-    "Clipes não ficam mais soltos em Downloads: a cópia do navegador vai para a pasta do vídeo e é apagada.",
-    "Quando o vídeo fica pronto, imagens e clipes são apagados; se algo falhar, o Vynce tenta de novo ao abrir."
+    "Versão manual no modo Referência: aprove ou refaça cada imagem e cada clipe.",
+    "Clipes com a primeira palavra cortada são detectados e refeitos.",
+    "Vídeo em tela cheia aparece inteiro, sem cortar."
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.36.zip",
-  "sha256": "c1c40916f133917f80218e19755fc9c62ed7d633f745ab072f43f49cb1ca85f5",
-  "tamanho": 41059907
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.37.zip",
+  "sha256": "dfbbe24705aeae4d03edb56876bedb1de7bf297ebf64a685d15ee9fbbe29070b",
+  "tamanho": 41065027
 }
