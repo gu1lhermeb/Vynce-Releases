@@ -1,11 +1,10 @@
 {
-  "version": "1.0.32",
+  "version": "1.0.33",
   "published_at": "2026-12-22",
   "notes": [
-    "Palavra-chave falada com clareza e conferida no áudio",
-    "Botão para conferir o saldo de todas as contas do Flow"
+    "Análise, roteiro e imagens feitos ao mesmo tempo no modo Referência"
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.32.zip",
-  "sha256": "221937eb1f143a8ead0a42b7f878957391041d414e62526a5752a728f3ac394d",
-  "tamanho": 40997150
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.33.zip",
+  "sha256": "97405802784cd43c4999b8f86aa18e4d846fa9b65feaee047b4d88b33a2e0831",
+  "tamanho": 40998214
 }
