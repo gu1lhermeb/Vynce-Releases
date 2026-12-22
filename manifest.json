@@ -1,10 +1,10 @@
 {
-  "version": "1.0.33",
+  "version": "1.0.34",
   "published_at": "2026-12-22",
   "notes": [
     "Análise, roteiro e imagens feitos ao mesmo tempo no modo Referência"
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.33.zip",
-  "sha256": "97405802784cd43c4999b8f86aa18e4d846fa9b65feaee047b4d88b33a2e0831",
-  "tamanho": 40998214
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.34.zip",
+  "sha256": "62290e94d83171226923bcdf51b1efef2164c0a6fb258e728211e07eb32a4398",
+  "tamanho": 40998808
 }
