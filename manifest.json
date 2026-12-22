@@ -1,10 +1,10 @@
 {
-  "version": "1.0.34",
+  "version": "1.0.35",
   "published_at": "2026-12-22",
   "notes": [
-    "Análise, roteiro e imagens feitos ao mesmo tempo no modo Referência"
+    "Vitrine: 10 novos perfis, nos nichos Finanças e negócios e Culinária."
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.34.zip",
-  "sha256": "62290e94d83171226923bcdf51b1efef2164c0a6fb258e728211e07eb32a4398",
-  "tamanho": 40998808
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.35.zip",
+  "sha256": "393bca565af3e9be308a332754b0cd9ab61fdf7565025bc79dd29c2e4878319a",
+  "tamanho": 41058787
 }
