@@ -1,11 +1,11 @@
 {
-  "version": "1.0.43",
+  "version": "1.0.44",
   "published_at": "2026-12-23",
   "notes": [
-    "O Chrome do Vynce agora fecha sozinho depois de cada imagem, clipe, leitura de créditos ou troca de conta, liberando memória.",
-    "Seu login do Google Flow continua salvo e o seu Chrome pessoal não é afetado."
+    "Novo aviso de atualização, mais simples",
+    "Novidades resumidas em uma lista curta"
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.43.zip",
-  "sha256": "483ed7aa4abef3c20a317d70d4f51d99f3bc2bb32579753f1d0d730e83617308",
-  "tamanho": 41069559
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.44.zip",
+  "sha256": "546d2e3fed00de4c053046df12abc2d5cf72c1b85c6796267d1243b313f153d8",
+  "tamanho": 41070229
 }
