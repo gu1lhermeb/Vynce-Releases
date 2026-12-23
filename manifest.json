@@ -1,11 +1,12 @@
 {
-  "version": "1.0.48",
+  "version": "1.0.49",
   "published_at": "2026-12-23",
   "notes": [
-    "Só instala atualizações assinadas pelo Vynce"
+    "Aviso de atualização no centro, com fundo desfocado",
+    "Novidades com conferido verde"
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.48.zip",
-  "sha256": "5c7282746090eeb1c76b7ba1b27b70bb6dcd4bc76d49a93ba6cefaa66ce96c46",
-  "tamanho": 41074075,
-  "assinatura": "U1NIU0lHAAAAAQAAAH8AAAAic2stZWNkc2Etc2hhMi1uaXN0cDI1NkBvcGVuc3NoLmNvbQAAAAhuaXN0cDI1NgAAAEEEosCZ4+2qffn/+EsqDbtqrK7pU3JkX8QKG6xe23dX1X9N5ukCPZ3sP22ljV6AUh+DBZPUyTJEvOxbcJhf0GkESgAAAARzc2g6AAAADXZ5bmNlLXJlbGVhc2UAAAAAAAAABnNoYTUxMgAAAHgAAAAic2stZWNkc2Etc2hhMi1uaXN0cDI1NkBvcGVuc3NoLmNvbQAAAEkAAAAgZZe2dJZo5S0JMiSPVpUL55eoHx0Qy87UM1dvLXE1VB0AAAAhAOHpa4UZRlO3MNEfoO/zqCpc8Bru3sazbhzB1NoGiwi9IQAAAAE="
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.49.zip",
+  "sha256": "66a1dcb7fac141755081188d6aa6428f0f2b89f8aa2969286fab4a5525bcbb14",
+  "tamanho": 41074088,
+  "assinatura": "U1NIU0lHAAAAAQAAAH8AAAAic2stZWNkc2Etc2hhMi1uaXN0cDI1NkBvcGVuc3NoLmNvbQAAAAhuaXN0cDI1NgAAAEEEosCZ4+2qffn/+EsqDbtqrK7pU3JkX8QKG6xe23dX1X9N5ukCPZ3sP22ljV6AUh+DBZPUyTJEvOxbcJhf0GkESgAAAARzc2g6AAAADXZ5bmNlLXJlbGVhc2UAAAAAAAAABnNoYTUxMgAAAHgAAAAic2stZWNkc2Etc2hhMi1uaXN0cDI1NkBvcGVuc3NoLmNvbQAAAEkAAAAgZW8T8RgYoHqyZLKCv4ThnoyJsZCmAmnCAHa7qQnmIeQAAAAhANQExKNGyjBEk6emVc4/Y3UReNOpFgmaiL78ivossnttIQAAAAE="
 }
