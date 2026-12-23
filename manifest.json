@@ -1,10 +1,11 @@
 {
-  "version": "1.0.42",
+  "version": "1.0.43",
   "published_at": "2026-12-23",
   "notes": [
-    "Clipes com a fala completa não são mais reprovados quando a transcrição separa as palavras de outro jeito (ex.: “morno toda manhã” × “amor no todo amanhã”)."
+    "O Chrome do Vynce agora fecha sozinho depois de cada imagem, clipe, leitura de créditos ou troca de conta, liberando memória.",
+    "Seu login do Google Flow continua salvo e o seu Chrome pessoal não é afetado."
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.42.zip",
-  "sha256": "6ad401c6378ce6b30b77b99cdb4d7130e6023e46ebdf76ae79017f947122e330",
-  "tamanho": 41068613
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.43.zip",
+  "sha256": "483ed7aa4abef3c20a317d70d4f51d99f3bc2bb32579753f1d0d730e83617308",
+  "tamanho": 41069559
 }
