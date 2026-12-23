@@ -1,11 +1,11 @@
 {
-  "version": "1.0.50",
+  "version": "1.0.51",
   "published_at": "2026-12-23",
   "notes": [
-    "Troca de abas mais suave"
+    "Clipe com fala completa não é mais reprovado à toa"
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.50.zip",
-  "sha256": "3ed9be839df8502035e9137172ae19b06a37bcb8757712bc175679813ab22432",
-  "tamanho": 41074109,
-  "assinatura": "U1NIU0lHAAAAAQAAAH8AAAAic2stZWNkc2Etc2hhMi1uaXN0cDI1NkBvcGVuc3NoLmNvbQAAAAhuaXN0cDI1NgAAAEEEosCZ4+2qffn/+EsqDbtqrK7pU3JkX8QKG6xe23dX1X9N5ukCPZ3sP22ljV6AUh+DBZPUyTJEvOxbcJhf0GkESgAAAARzc2g6AAAADXZ5bmNlLXJlbGVhc2UAAAAAAAAABnNoYTUxMgAAAHcAAAAic2stZWNkc2Etc2hhMi1uaXN0cDI1NkBvcGVuc3NoLmNvbQAAAEgAAAAgGA+cOQeM7XFRf5I0jJZJnrJkxVAyuwRHQNUNojJ33JEAAAAgJsshkHyDQ+le7wcp7U3Hg/72iBG2dqCobfWsFKPzg34hAAAAAQ=="
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.51.zip",
+  "sha256": "8b8245574126db6333e02884ac7bf1532ba419e663bd68928bf235d34a59c31f",
+  "tamanho": 41074207,
+  "assinatura": "U1NIU0lHAAAAAQAAAH8AAAAic2stZWNkc2Etc2hhMi1uaXN0cDI1NkBvcGVuc3NoLmNvbQAAAAhuaXN0cDI1NgAAAEEEosCZ4+2qffn/+EsqDbtqrK7pU3JkX8QKG6xe23dX1X9N5ukCPZ3sP22ljV6AUh+DBZPUyTJEvOxbcJhf0GkESgAAAARzc2g6AAAADXZ5bmNlLXJlbGVhc2UAAAAAAAAABnNoYTUxMgAAAHgAAAAic2stZWNkc2Etc2hhMi1uaXN0cDI1NkBvcGVuc3NoLmNvbQAAAEkAAAAgNnX9Db8TXqxs2PwSR8bHHXZqKht5W57ksljOZFSZUnAAAAAhAN9s7sNr2Mck3A7b13iYhIEPqj02VPUoHN7mNGON1r7lIQAAAAE="
 }
