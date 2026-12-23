@@ -1,11 +1,11 @@
 {
-  "version": "1.0.44",
+  "version": "1.0.45",
   "published_at": "2026-12-23",
   "notes": [
-    "Novo aviso de atualização, mais simples",
-    "Novidades resumidas em uma lista curta"
+    "Aviso de atualização menor e mais simples",
+    "Caixinha de presente animada"
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.44.zip",
-  "sha256": "546d2e3fed00de4c053046df12abc2d5cf72c1b85c6796267d1243b313f153d8",
-  "tamanho": 41070229
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.45.zip",
+  "sha256": "0a8cf3a74a1b8a20ba68739ebbcc6ebf2809d828bb43760524c6901e668c0c3a",
+  "tamanho": 41070270
 }
