@@ -1,10 +1,11 @@
 {
-  "version": "1.0.38",
+  "version": "1.0.39",
   "published_at": "2026-12-22",
   "notes": [
-    "Emenda entre clipes da mesma cena: o próximo começa do fim real do anterior, sem pulo."
+    "Novo Reels: as opções do modo agora abrem uma por vez. Escolha uma, ela fecha e a próxima abre.",
+    "Cada opção fechada mostra o que você escolheu e pode ser reaberta com um clique."
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.38.zip",
-  "sha256": "8314b014dbe0fc1ad9f4fe1b0e2a1bacac0091f97783b610211f34b839d32cdc",
-  "tamanho": 41065110
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.39.zip",
+  "sha256": "6b960ed6bc53fd80a904facc182afac7530ced07c0fcab7aeb55ad4e748a3406",
+  "tamanho": 41067070
 }
