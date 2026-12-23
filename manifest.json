@@ -1,11 +1,11 @@
 {
-  "version": "1.0.47",
+  "version": "1.0.48",
   "published_at": "2026-12-23",
   "notes": [
-    "Aviso de atualização no topo, sem escurecer a tela",
-    "Confetes saindo da caixa de presente"
+    "Só instala atualizações assinadas pelo Vynce"
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.47.zip",
-  "sha256": "e1839cbce8f30bdcd196b22031bc42f926f7209d2708d2f204332870f18b24c7",
-  "tamanho": 41071659
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.48.zip",
+  "sha256": "5c7282746090eeb1c76b7ba1b27b70bb6dcd4bc76d49a93ba6cefaa66ce96c46",
+  "tamanho": 41074075,
+  "assinatura": "U1NIU0lHAAAAAQAAAH8AAAAic2stZWNkc2Etc2hhMi1uaXN0cDI1NkBvcGVuc3NoLmNvbQAAAAhuaXN0cDI1NgAAAEEEosCZ4+2qffn/+EsqDbtqrK7pU3JkX8QKG6xe23dX1X9N5ukCPZ3sP22ljV6AUh+DBZPUyTJEvOxbcJhf0GkESgAAAARzc2g6AAAADXZ5bmNlLXJlbGVhc2UAAAAAAAAABnNoYTUxMgAAAHgAAAAic2stZWNkc2Etc2hhMi1uaXN0cDI1NkBvcGVuc3NoLmNvbQAAAEkAAAAgZZe2dJZo5S0JMiSPVpUL55eoHx0Qy87UM1dvLXE1VB0AAAAhAOHpa4UZRlO3MNEfoO/zqCpc8Bru3sazbhzB1NoGiwi9IQAAAAE="
 }
