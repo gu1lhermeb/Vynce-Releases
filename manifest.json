@@ -1,11 +1,11 @@
 {
-  "version": "1.0.39",
+  "version": "1.0.40",
   "published_at": "2026-12-22",
   "notes": [
-    "Novo Reels: as opções do modo agora abrem uma por vez. Escolha uma, ela fecha e a próxima abre.",
-    "Cada opção fechada mostra o que você escolheu e pode ser reaberta com um clique."
+    "React: se o fundo da imagem do avatar sair na cor errada, o Vynce cria outra imagem sozinho, uma vez.",
+    "React: se errar de novo, para antes de gerar o clipe e mostra o botão Tentar de novo."
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.39.zip",
-  "sha256": "6b960ed6bc53fd80a904facc182afac7530ced07c0fcab7aeb55ad4e748a3406",
-  "tamanho": 41067070
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.40.zip",
+  "sha256": "dc4bb18a2149b03ff73075f61f5893be4fdaa4b25ecb7ec595880e7dd35f1c2d",
+  "tamanho": 41067723
 }
