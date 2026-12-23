@@ -1,11 +1,10 @@
 {
-  "version": "1.0.41",
-  "published_at": "2026-12-22",
+  "version": "1.0.42",
+  "published_at": "2026-12-23",
   "notes": [
-    "Headline: vídeo sem fala mantém o áudio original. Antes, um som podia ser confundido com fala e trocar o áudio.",
-    "React: sons sem voz não são mais tratados como fala na análise."
+    "Clipes com a fala completa não são mais reprovados quando a transcrição separa as palavras de outro jeito (ex.: “morno toda manhã” × “amor no todo amanhã”)."
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.41.zip",
-  "sha256": "344b6b9be775d0b1580abe1445dd932b0162ae6640f85e2083792e2f00ffcd81",
-  "tamanho": 41068368
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.42.zip",
+  "sha256": "6ad401c6378ce6b30b77b99cdb4d7130e6023e46ebdf76ae79017f947122e330",
+  "tamanho": 41068613
 }
