@@ -1,11 +1,11 @@
 {
-  "version": "1.0.46",
+  "version": "1.0.47",
   "published_at": "2026-12-23",
   "notes": [
-    "Lista de contas do Flow com rolagem",
-    "Ícone do Vynce mais animado"
+    "Aviso de atualização no topo, sem escurecer a tela",
+    "Confetes saindo da caixa de presente"
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.46.zip",
-  "sha256": "0e3abeca8eddb658c156c11b3779badfeee57a3427f1e7635e69cab6c8a616ee",
-  "tamanho": 41070753
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.47.zip",
+  "sha256": "e1839cbce8f30bdcd196b22031bc42f926f7209d2708d2f204332870f18b24c7",
+  "tamanho": 41071659
 }
