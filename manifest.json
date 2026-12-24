@@ -1,13 +1,13 @@
 {
-  "version": "1.0.54",
+  "version": "1.0.55",
   "published_at": "2026-12-23",
   "notes": [
-    "Flow no modo normal, com o agente desligado",
-    "Clipes sempre no Veo 3.1 Lite em 720p",
-    "Corrige imagem que saía deitada no Flow"
+    "Botão Corrigir com o Hermes nos vídeos que derem erro",
+    "Hermes explica na tela o que mudou ou o que falta",
+    "Retomar não usa mais descrições de cenas antigas"
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.54.zip",
-  "sha256": "be2bee67898a0899df9e1e6b0591faff27f7ec6bd93ba46f40551d14542cb7e0",
-  "tamanho": 41126851,
-  "assinatura": "U1NIU0lHAAAAAQAAAH8AAAAic2stZWNkc2Etc2hhMi1uaXN0cDI1NkBvcGVuc3NoLmNvbQAAAAhuaXN0cDI1NgAAAEEEosCZ4+2qffn/+EsqDbtqrK7pU3JkX8QKG6xe23dX1X9N5ukCPZ3sP22ljV6AUh+DBZPUyTJEvOxbcJhf0GkESgAAAARzc2g6AAAADXZ5bmNlLXJlbGVhc2UAAAAAAAAABnNoYTUxMgAAAHgAAAAic2stZWNkc2Etc2hhMi1uaXN0cDI1NkBvcGVuc3NoLmNvbQAAAEkAAAAhAJvHKKnfiYmTv6utceIE3NzHoJ7+1VBQj9NcJr+Up8z1AAAAICmdBEREeGVdz9Wu0/e8XUA7386pDGR843BBRA97WpCAIQAAAAE="
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.55.zip",
+  "sha256": "8c0499ee23adf36ef6d58c44b75f52894719eff4cfb4de26b46d0dbbc039ab74",
+  "tamanho": 41139306,
+  "assinatura": "U1NIU0lHAAAAAQAAAH8AAAAic2stZWNkc2Etc2hhMi1uaXN0cDI1NkBvcGVuc3NoLmNvbQAAAAhuaXN0cDI1NgAAAEEEosCZ4+2qffn/+EsqDbtqrK7pU3JkX8QKG6xe23dX1X9N5ukCPZ3sP22ljV6AUh+DBZPUyTJEvOxbcJhf0GkESgAAAARzc2g6AAAADXZ5bmNlLXJlbGVhc2UAAAAAAAAABnNoYTUxMgAAAHgAAAAic2stZWNkc2Etc2hhMi1uaXN0cDI1NkBvcGVuc3NoLmNvbQAAAEkAAAAhANsd86BU/yHlL0wAADt6fJ6LqZSkQHAfjn3+KtGVA46ZAAAAIC+rvAVkTyzflT57KEuRT8nEZtCd1kBcZQQNUVAgZC/rIQAAAAE="
 }
