@@ -1,13 +1,13 @@
 {
-  "version": "1.0.55",
-  "published_at": "2026-12-23",
+  "version": "1.0.56",
+  "published_at": "2026-12-27",
   "notes": [
-    "Botão Corrigir com o Hermes nos vídeos que derem erro",
-    "Hermes explica na tela o que mudou ou o que falta",
-    "Retomar não usa mais descrições de cenas antigas"
+    "Erros vão sozinhos para o Hermes, que corrige e continua",
+    "Corrigido o erro ao enviar a foto inicial ao Flow",
+    "Headline com fala e retomada de vídeos mais confiáveis"
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.55.zip",
-  "sha256": "8c0499ee23adf36ef6d58c44b75f52894719eff4cfb4de26b46d0dbbc039ab74",
-  "tamanho": 41139306,
-  "assinatura": "U1NIU0lHAAAAAQAAAH8AAAAic2stZWNkc2Etc2hhMi1uaXN0cDI1NkBvcGVuc3NoLmNvbQAAAAhuaXN0cDI1NgAAAEEEosCZ4+2qffn/+EsqDbtqrK7pU3JkX8QKG6xe23dX1X9N5ukCPZ3sP22ljV6AUh+DBZPUyTJEvOxbcJhf0GkESgAAAARzc2g6AAAADXZ5bmNlLXJlbGVhc2UAAAAAAAAABnNoYTUxMgAAAHgAAAAic2stZWNkc2Etc2hhMi1uaXN0cDI1NkBvcGVuc3NoLmNvbQAAAEkAAAAhANsd86BU/yHlL0wAADt6fJ6LqZSkQHAfjn3+KtGVA46ZAAAAIC+rvAVkTyzflT57KEuRT8nEZtCd1kBcZQQNUVAgZC/rIQAAAAE="
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.56.zip",
+  "sha256": "167d748db2c9c404dad290f9ff5e57c91be42758a786c6d9c1580d0009b668f4",
+  "tamanho": 41144062,
+  "assinatura": "U1NIU0lHAAAAAQAAAH8AAAAic2stZWNkc2Etc2hhMi1uaXN0cDI1NkBvcGVuc3NoLmNvbQAAAAhuaXN0cDI1NgAAAEEEosCZ4+2qffn/+EsqDbtqrK7pU3JkX8QKG6xe23dX1X9N5ukCPZ3sP22ljV6AUh+DBZPUyTJEvOxbcJhf0GkESgAAAARzc2g6AAAADXZ5bmNlLXJlbGVhc2UAAAAAAAAABnNoYTUxMgAAAHgAAAAic2stZWNkc2Etc2hhMi1uaXN0cDI1NkBvcGVuc3NoLmNvbQAAAEkAAAAgJ/rfMXWvdQtgv3SDwqxro2LxHdwM6qQg5eNvivDRzuUAAAAhAJ35ziZma2ZjTZNmn45HE3osH+NAFjoZr4xr1Kr+pcP4IQAAAAE="
 }
