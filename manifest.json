@@ -1,12 +1,12 @@
 {
-  "version": "1.0.57",
+  "version": "1.0.58",
   "published_at": "2026-12-29",
   "notes": [
-    "Saldo do Flow não é relido se foi checado há até 30 min",
-    "Tempo da última leitura do saldo mostra horas e dias"
+    "Clipe com palavra repetida seguida agora é refeito",
+    "Pedido ao Veo proíbe gaguejar ou dobrar palavras"
   ],
-  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.57.zip",
-  "sha256": "ec8cbe30e2e17d0a54723409f31f1757ed6f5ef76399e1ca6a156b9451575bee",
-  "tamanho": 41144798,
-  "assinatura": "U1NIU0lHAAAAAQAAAH8AAAAic2stZWNkc2Etc2hhMi1uaXN0cDI1NkBvcGVuc3NoLmNvbQAAAAhuaXN0cDI1NgAAAEEEosCZ4+2qffn/+EsqDbtqrK7pU3JkX8QKG6xe23dX1X9N5ukCPZ3sP22ljV6AUh+DBZPUyTJEvOxbcJhf0GkESgAAAARzc2g6AAAADXZ5bmNlLXJlbGVhc2UAAAAAAAAABnNoYTUxMgAAAHgAAAAic2stZWNkc2Etc2hhMi1uaXN0cDI1NkBvcGVuc3NoLmNvbQAAAEkAAAAgUMY/D7jFQ1ufftahiNZmzeSTtNGg/T1rFxLMrsYB8KUAAAAhAP97LnET7hr/JVEEB3OKf16stgVkH3ZXYklAL5wdG7afIQAAAAE="
+  "zip_url": "https://raw.githubusercontent.com/gu1lhermeb/Vynce-Releases/main/releases/Vynce-1.0.58.zip",
+  "sha256": "302b591573869a32e62a448cfad889504411485a1e9a6381bca30cbd6e1d0e97",
+  "tamanho": 41144971,
+  "assinatura": "U1NIU0lHAAAAAQAAAH8AAAAic2stZWNkc2Etc2hhMi1uaXN0cDI1NkBvcGVuc3NoLmNvbQAAAAhuaXN0cDI1NgAAAEEEosCZ4+2qffn/+EsqDbtqrK7pU3JkX8QKG6xe23dX1X9N5ukCPZ3sP22ljV6AUh+DBZPUyTJEvOxbcJhf0GkESgAAAARzc2g6AAAADXZ5bmNlLXJlbGVhc2UAAAAAAAAABnNoYTUxMgAAAHgAAAAic2stZWNkc2Etc2hhMi1uaXN0cDI1NkBvcGVuc3NoLmNvbQAAAEkAAAAgQJYwIQvZ/i4onEGkjfO4XQr7vAa1B47T1rCbvoYM/HYAAAAhALQmDV8V4gx7sVJzNLbHjyG/x+j6v7O2vXtUAjAWh2BsIQAAAAE="
 }
